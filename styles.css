@@ -1,0 +1,21 @@
+button {
+  font-family: "Roboto Mono", monospace;
+  font-size: 16px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 12px;
+  background: #202020;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin: 6px;
+}
+
+button:hover {
+  background: #383838;
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.97);
+}
