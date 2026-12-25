@@ -1,0 +1,57 @@
+
+{
+  "name": "SMod SideKick Scratchblocks Reference",
+  "description": "Visual examples of Scratch scripts.",
+  "resources": [
+    {
+      "title": "Starter script",
+      "topic": "starter",
+      "image": "https://swasthikmid.github.io/SMod-SideKick/Start.png"
+    },
+    {
+      "title": "Movement",
+      "topic": "motion",
+      "image": "https://swasthikmid.github.io/SMod-SideKick/move.png"
+    },
+    {
+      "title": "Keyboard movement",
+      "topic": "keyboard controls",
+      "image": "https://swasthikmid.github.io/SMod-SideKick/keymove.png"
+    },
+    {
+      "title": "Score with variables",
+      "topic": "variables and score",
+      "image": "https://swasthikmid.github.io/SMod-SideKick/simplescore.png"
+    },
+    {
+      "title": "Simple loops",
+      "topic": "loops",
+      "image": "https://swasthikmid.github.io/SMod-SideKick/simpleloops.png"
+    },
+    {
+      "title": "Conditions",
+      "topic": "if and conditional logic",
+      "image": "https://swasthikmid.github.io/SMod-SideKick/condition.png"
+    },
+    {
+      "title": "Clones",
+      "topic": "cloning",
+      "image": "https://swasthikmid.github.io/SMod-SideKick/clones.png"
+    },
+    {
+      "title": "Broadcast messages",
+      "topic": "broadcasting",
+      "image": "https://swasthikmid.github.io/SMod-SideKick/broadcast.png"
+    },
+    {
+      "title": "Animation",
+      "topic": "costume animation",
+      "image": "https://swasthikmid.github.io/SMod-SideKick/animation.png"
+    },
+    {
+      "title": "Custom blocks",
+      "topic": "custom blocks",
+      "image": "https://swasthikmid.github.io/SMod-SideKick/customBlocks.png"
+    }
+  ]
+}
